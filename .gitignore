@@ -3,3 +3,4 @@
 /results
 /db.sqlite*
 /.envrc
+.direnv
