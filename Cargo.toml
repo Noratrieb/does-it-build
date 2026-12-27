@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-askama = "0.14.0"
+askama = "0.16.1"
 axum = { version = "0.8.6", default-features = false, features = [
     "http1",
     "matched-path",
@@ -15,16 +15,15 @@ axum = { version = "0.8.6", default-features = false, features = [
     "macros",
 ] }
 futures = "0.3.30"
-jiff = "0.2.16"
-jsonwebtoken = { version = "9.3.1" }
-octocrab = "0.47.1"
-reqwest = { version = "0.12.7", features = [
-    "rustls-tls",
+jiff = "1.1.1"
+octocrab = "0.55.6"
+reqwest = { version = "0.13.5", features = [
+    "rustls",
     "http2",
 ], default-features = false }
-rootcause = "0.10.0"
+rootcause = "0.13.1"
 serde = { version = "1.0.210", features = ["derive"] }
-sqlx = { version = "0.8.2", features = ["runtime-tokio", "sqlite"] }
+sqlx = { version = "0.9.1", features = ["runtime-tokio", "sqlite"] }
 tempfile = "3.12.0"
 tokio = { version = "1.40.0", features = ["full"] }
 tracing = { version = "0.1.40", features = ["attributes"] }

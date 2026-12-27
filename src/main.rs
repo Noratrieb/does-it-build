@@ -40,7 +40,7 @@ async fn main_inner() -> Result<()> {
         .context("invalid GITHUB_APP_ID")?;
     let key = std::env::var("GITHUB_APP_PRIVATE_KEY")
         .context("missing GITHUB_APP_PRIVATE_KEY env var")?;
-    let key = jsonwebtoken::EncodingKey::from_rsa_pem(key.as_bytes()).unwrap();
+    let key = octocrab::EncodingKey::from_rsa_pem(key.as_bytes()).unwrap();
 
     let github_client = octocrab::Octocrab::builder()
         .app(app_id.into(), key)

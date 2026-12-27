@@ -95,7 +95,7 @@ fn should_notify_since_last_notification(
     now.since(last_notification).is_ok_and(|diff| {
         diff.total((
             jiff::Unit::Month,
-            &last_notification.to_zoned(jiff::tz::TimeZone::UTC),
+            &last_notification.to_zoned_datetime(jiff::tz::TimeZone::UTC),
         ))
         .is_ok_and(|diff_months| diff_months >= 1.0)
     })
